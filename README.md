@@ -30,10 +30,10 @@ class MarcosCosta:
 
 ## Featured projects
 
-| Project | What it does |
-|---|---|
-| [ViaPass](https://github.com/marcosplc/ViaPass) | Describe the problem it solves |
-| [secure-key](https://github.com/marcosplc/secure-key) | Describe the problem it solves |
+| Project | What it does | Stack |
+|---|---|---|
+| [ViaPass](https://github.com/marcosplc/ViaPass) | Bus turnstile simulator: validates transit cards, charges the fare and handles balance top-ups (in development) | Python, FastAPI, PostgreSQL, HTML, CSS, JavaScript |
+| [secure-key](https://github.com/marcosplc/secure-key) | Password generator with adjustable length (5 to 25 characters) and click-to-copy | HTML, CSS, JavaScript |
 
 ## Contact
 
